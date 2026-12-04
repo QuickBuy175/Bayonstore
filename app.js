@@ -309,6 +309,15 @@ let products = [
         description: 'ក្រដាសជូតមាត់ ទន់ ស្វិត 20 ដុំ​/$2.50 , ទិញ 2 ដឹកជញ្ជូនឥតគិតថ្លៃ',
         rating: 4.0
     },
+    {
+        id: 'p202',
+        title: 'សំបុកត្រចៀកកាំស្ងួត',
+        category: 'Home & Living',
+        priceUSD: 40,
+        image: 'E:\Visdual\Bayonstore\Bayonstore\images\Living?auto=format&fit=crop&w=600&q=80',
+        description: 'សំបុកត្រចៀកកាំស្ងួត គ្មានជាតិគីមី 50 g/$40 , ទិញ 2 ដឹកជញ្ជូនឥតគិតថ្លៃ',
+        rating: 4.0
+    },
   {
         id: 'p999',
         title: 'Demo',
