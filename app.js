@@ -314,7 +314,7 @@ let products = [
         title: 'សំបុកត្រចៀកកាំស្ងួត',
         category: 'Beauty & Health',
         priceUSD: 40,
-        <img src="Swiftlet.jpg" alt="Swiftlet">
+        <img src="images/Swiftlet.jpg" alt="Swiftlet">
         image: 'Swiftlet.jpg?auto=format&fit=crop&w=600&q=80',
         description: 'សំបុកត្រចៀកកាំស្ងួត គ្មានជាតិគីមី 50 g/$40 , ទិញ 2 ដឹកជញ្ជូនឥតគិតថ្លៃ',
         rating: 4.0
