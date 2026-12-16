@@ -314,7 +314,7 @@ let products = [
         title: 'សំបុកត្រចៀកកាំស្ងួត',
         category: 'Beauty & Health',
         priceUSD: 40,
-        image: 'https://github.com/QuickBuy175/Bayonstore/blob/main/images/Living/tissue.png?raw=true?auto=format&fit=crop&w=600&q=80',
+        image: 'https://github.com/QuickBuy175/Bayonstore/blob/main/images/Fashion/Swiftlet.jpg?raw=true?auto=format&fit=crop&w=600&q=80',
         description: 'សំបុកត្រចៀកកាំស្ងួត គ្មានជាតិគីមី 50 g/$40 , ទិញ 2 ដឹកជញ្ជូនឥតគិតថ្លៃ',
         rating: 4.0
     },
